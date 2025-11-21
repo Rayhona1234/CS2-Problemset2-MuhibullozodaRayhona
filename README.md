@@ -1,1 +1,1 @@
-# CS2-Problemset2-MuhibullozodaRayhona
+# CS2-Problemset3-MuhibullozodaRayhona
